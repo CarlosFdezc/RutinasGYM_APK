@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">RutinaGym</string>
+
+
+    <string-array name="gruposMusculares">
+        <item>Seleccione grupo muscular:</item>
+        <item>EspaldaBiceps</item>
+        <item>PechoTriceps</item>
+        <item>PiernaCompleta</item>
+        <item>HombroBrazo</item>
+        <item>CardioAbs</item>
+
+    </string-array>
+
+</resources>
